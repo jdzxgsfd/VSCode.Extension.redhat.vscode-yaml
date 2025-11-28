@@ -1,0 +1,1 @@
+# VSCode.Extension.redhat.vscode-yaml
